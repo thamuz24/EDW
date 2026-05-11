@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://difcorgmlstqb"]
+
+[ext_resource type="Texture2D" uid="uid://cdduc1p1sptkg" path="res://TestBg/sprite/test_bg.png" id="1_8nrg5"]
+[ext_resource type="PackedScene" uid="uid://2tylan42pmya" path="res://player.tscn" id="2_hdwi5"]
+
+[node name="TestBg" type="Node2D" unique_id=1304899163]
+
+[node name="TestBg" type="Sprite2D" parent="." unique_id=834782579]
+position = Vector2(640, 360)
+scale = Vector2(0.78, 0.78)
+texture = ExtResource("1_8nrg5")
+
+[node name="Player" parent="." unique_id=2124039533 instance=ExtResource("2_hdwi5")]
+position = Vector2(40, 41)
+scale = Vector2(0.78, 0.78)
